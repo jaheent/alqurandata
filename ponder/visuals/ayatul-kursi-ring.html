@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ayat al-Kursi — Mirror</title>
+    <style>
+      /* Silver-base Mirror visual — color strictly for highlights */
+      :root {
+        --bg: #0b0e11;
+        --elev: #12171c;
+        --border: #262f38;
+        --rail: #3a444f;
+        --silver: #a9b3be;
+        --text: #edf1f5;
+        --muted: #98a2ad;
+        --dim: #66707a;
+        --accent: #22c55e;
+        --accent-bright: #4ade80;
+        --accent-soft: rgba(34, 197, 94, 0.12);
+        --accent-border: rgba(74, 222, 128, 0.38);
+        --rare: #d9b87a;
+        --rare-soft: rgba(217, 184, 122, 0.14);
+        --rare-border: rgba(217, 184, 122, 0.4);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .mirror-card {
+        width: 100%;
+        max-width: 520px;
+        margin: 0 auto;
+        padding: 12px 12px 14px;
+        display: grid;
+        gap: 10px;
+      }
+
+      /* Single minimal header: active layer label + Play/Pause */
+      .bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .bar-left {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-width: 0;
+      }
+
+      .layer-title {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .layer-tag {
+        font-size: 10.5px;
+        font-weight: 500;
+        padding: 2px 7px;
+        border-radius: 999px;
+        border: 1px solid var(--accent-border);
+        background: var(--accent-soft);
+        color: var(--accent-bright);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .layer-tag.rare {
+        color: var(--rare);
+        background: var(--rare-soft);
+        border-color: var(--rare-border);
+      }
+
+      /* Mirror bracket lines */
+      .mirror-wrap {
+        display: grid;
+        grid-template-columns: 30px minmax(0, 1fr);
+        gap: 4px;
+        padding: 4px 0;
+      }
+
+      .rail-svg {
+        width: 30px;
+        height: 100%;
+        overflow: visible;
+      }
+
+      .rail-path {
+        fill: none;
+        stroke: var(--rail);
+        stroke-width: 1.2;
+        transition: stroke 280ms ease, stroke-width 280ms ease;
+      }
+
+      .rail-path.active {
+        stroke: var(--accent-bright);
+        stroke-width: 2;
+      }
+
+      .rail-path.rare-active {
+        stroke: var(--rare);
+        stroke-width: 2;
+      }
+
+      .mirror-list {
+        display: grid;
+        gap: 2px;
+      }
+
+      .m-row {
+        display: grid;
+        grid-template-columns: 16px minmax(0, 1fr);
+        align-items: baseline;
+        gap: 5px;
+        padding: 2px 6px;
+        border-radius: 7px;
+        cursor: pointer;
+        transition: opacity 260ms ease, background 220ms ease;
+      }
+
+      .m-row.dim {
+        opacity: 0.3;
+      }
+
+      .m-row.active {
+        background: var(--accent-soft);
+      }
+
+      .m-row.rare-active {
+        background: var(--rare-soft);
+      }
+
+      .m-idx {
+        font-size: 10px;
+        font-variant-numeric: tabular-nums;
+        color: var(--dim);
+      }
+
+      .m-row.active .m-idx {
+        color: var(--accent-bright);
+        font-weight: 600;
+      }
+
+      .m-row.rare-active .m-idx {
+        color: var(--rare);
+        font-weight: 600;
+      }
+
+      .m-ar {
+        font-family: 'Scheherazade New', 'Amiri', 'Noto Naskh Arabic', serif;
+        direction: rtl;
+        unicode-bidi: isolate;
+        text-align: right;
+        font-size: clamp(19px, 4.9vw, 23px);
+        line-height: 1.65;
+        letter-spacing: 0;
+        color: var(--text);
+        word-break: keep-all;
+      }
+
+      .m-row.active .kw {
+        color: var(--accent-bright);
+      }
+
+      .m-row.rare-active .kw-rare {
+        color: var(--rare);
+      }
+
+      /* Compact active-pair meaning */
+      .detail {
+        padding: 10px 11px;
+        background: var(--elev);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        display: grid;
+        gap: 6px;
+      }
+
+      .d-line {
+        display: grid;
+        grid-template-columns: 16px minmax(0, 1fr);
+        gap: 6px;
+        font-size: 12px;
+        line-height: 1.42;
+        color: var(--text);
+      }
+
+      .d-num {
+        font-size: 10px;
+        font-weight: 600;
+        color: var(--accent-bright);
+        font-variant-numeric: tabular-nums;
+        padding-top: 1px;
+      }
+
+      .d-num.rare {
+        color: var(--rare);
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+
+      .chip {
+        font-size: 10px;
+        padding: 1px 7px;
+        border-radius: 999px;
+        border: 1px solid var(--accent-border);
+        background: var(--accent-soft);
+        color: var(--accent-bright);
+      }
+
+      .chip.rare {
+        border-color: var(--rare-border);
+        background: var(--rare-soft);
+        color: var(--rare);
+      }
+
+      .chip .ar-chip {
+        font-family: 'Scheherazade New', 'Amiri', serif;
+        font-size: 12.5px;
+        direction: rtl;
+        unicode-bidi: isolate;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          transition: none !important;
+        }
+      }
+    </style>
+  <style id="offline-font-style">
+  @font-face {
+    font-family: 'Scheherazade New';
+    src: url('file:///android_asset/fonts/scheherazade_new.ttf') format('truetype');
+    font-weight: 400 700;
+    font-display: swap;
+  }
+</style>
+</head>
+  <body>
+    <main class="mirror-card" id="rootCard">
+      <div class="bar">
+        <div class="bar-left">
+          <span class="layer-title" id="layerTitle"></span>
+          <span class="layer-tag" id="layerTag"></span>
+        </div>
+        <ryugi-action-icon id="playBtn" icon="pause" size="small" aria-label="Pause or play cycle"></ryugi-action-icon>
+      </div>
+
+      <section id="mirrorView" class="mirror-wrap" aria-label="Mirrored Arabic clauses of Ayat al-Kursi"></section>
+
+      <section id="detail" class="detail" aria-live="polite"></section>
+    </main>
+
+    <script>
+      const LAYERS = [
+        {
+          id: 'L1',
+          tag: '1 ↔ 9',
+          title: 'Divine Names',
+          rare: false,
+          lines: [1, 9],
+          chips: [{ label: 'ٱلْقَيُّومُ · 3×', ar: true, rare: false }],
+        },
+        {
+          id: 'L2',
+          tag: '2 ↔ 8 · Unique',
+          title: 'Zero Sleep, Zero Strain',
+          rare: true,
+          lines: [2, 8],
+          chips: [
+            { label: 'سِنَة (وسن) · 1×', ar: true, rare: true },
+            { label: 'يَـُٔودُهُۥ (أود) · 1×', ar: true, rare: true },
+          ],
+        },
+        {
+          id: 'L3',
+          tag: '3 ↔ 7',
+          title: 'Heavens, Earth & Kursi',
+          rare: true,
+          lines: [3, 7],
+          chips: [
+            { label: 'كُرْسِيّ (كرس) · 2×', ar: true, rare: true },
+            { label: 'vs 38:34', ar: false, rare: false },
+          ],
+        },
+        {
+          id: 'L4',
+          tag: '4 ↔ 6',
+          title: 'By His Leave & Will',
+          rare: false,
+          lines: [4, 6],
+          chips: [
+            { label: 'إِلَّا', ar: true, rare: false },
+            { label: 'حوط · 28×', ar: true, rare: false },
+          ],
+        },
+        {
+          id: 'L5',
+          tag: '5 · Center',
+          title: 'Complete Knowledge',
+          rare: false,
+          lines: [5],
+          chips: [
+            { label: 'Muslim #1885', ar: false, rare: false },
+            { label: 'Bukhari #2311', ar: false, rare: false },
+          ],
+        },
+      ];
+
+      const SEGMENTS = {
+        1: {
+          layer: 'L1',
+          rich: 'ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ <span class="kw">ٱلْحَىُّ ٱلْقَيُّومُ</span>',
+          en: 'Allah — no deity except Him, the Ever-Living, the Sustainer of all existence.',
+        },
+        2: {
+          layer: 'L2',
+          rich: 'لَا تَأْخُذُهُۥ <span class="kw-rare">سِنَةٌۭ</span> وَلَا نَوْمٌۭ',
+          en: 'Neither drowsiness overtakes Him nor sleep.',
+        },
+        3: {
+          layer: 'L3',
+          rich: 'لَّهُۥ مَا فِى <span class="kw">ٱلسَّمَٰوَٰتِ</span> وَمَا فِى <span class="kw">ٱلْأَرْضِ</span>',
+          en: 'To Him belongs whatever is in the heavens and whatever is on the earth.',
+        },
+        4: {
+          layer: 'L4',
+          rich: 'مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ <span class="kw">إِلَّا بِإِذْنِهِۦ</span>',
+          en: 'Who is it that can intercede with Him except by His permission?',
+        },
+        5: {
+          layer: 'L5',
+          rich: '<span class="kw">يَعْلَمُ</span> مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ',
+          en: 'He knows what is before them and what will be after them.',
+        },
+        6: {
+          layer: 'L4',
+          rich: 'وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ <span class="kw">إِلَّا بِمَا شَآءَ</span>',
+          en: 'And they encompass not a thing of His knowledge except for what He wills.',
+        },
+        7: {
+          layer: 'L3',
+          rich: 'وَسِعَ <span class="kw-rare">كُرْسِيُّهُ</span> <span class="kw">ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ</span>',
+          en: 'His Kursi extends over the heavens and the earth,',
+        },
+        8: {
+          layer: 'L2',
+          rich: 'وَلَا <span class="kw-rare">يَـُٔودُهُۥ</span> حِفْظُهُمَا',
+          en: 'and their preservation tires Him not.',
+        },
+        9: {
+          layer: 'L1',
+          rich: 'وَهُوَ <span class="kw">ٱلْعَلِىُّ ٱلْعَظِيمُ</span>',
+          en: 'And He is the Most High, the Most Great.',
+        },
+      };
+
+      const state = {
+        idx: 0,
+        playing: !window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+        timer: null,
+      };
+
+      const mirrorView = document.getElementById('mirrorView');
+      const detailEl = document.getElementById('detail');
+      const layerTitleEl = document.getElementById('layerTitle');
+      const layerTagEl = document.getElementById('layerTag');
+
+      function buildMirror() {
+        mirrorView.innerHTML = `
+          <svg class="rail-svg" aria-hidden="true"></svg>
+          <div class="mirror-list">
+            ${[1, 2, 3, 4, 5, 6, 7, 8, 9]
+              .map(
+                (n) => `
+              <div class="m-row" data-n="${n}" data-layer="${SEGMENTS[n].layer}">
+                <span class="m-idx">${n}</span>
+                <div class="m-ar" dir="rtl" lang="ar">${SEGMENTS[n].rich}</div>
+              </div>
+            `,
+              )
+              .join('')}
+          </div>
+        `;
+      }
+
+      function drawRails() {
+        const svg = mirrorView.querySelector('.rail-svg');
+        const rows = [...mirrorView.querySelectorAll('.m-row')];
+        if (!svg || rows.length !== 9) return;
+        const rect = svg.getBoundingClientRect();
+        if (!rect.height) return;
+        svg.setAttribute('viewBox', `0 0 30 ${rect.height}`);
+        const cur = LAYERS[state.idx];
+        const pairs = [
+          [0, 8, 'L1', 3],
+          [1, 7, 'L2', 10],
+          [2, 6, 'L3', 17],
+          [3, 5, 'L4', 24],
+        ];
+        svg.innerHTML = pairs
+          .map(([a, b, id, x]) => {
+            const ra = rows[a].getBoundingClientRect();
+            const rb = rows[b].getBoundingClientRect();
+            const ya = ra.top - rect.top + ra.height / 2;
+            const yb = rb.top - rect.top + rb.height / 2;
+            const cls = cur.id === id ? (cur.rare ? 'rare-active' : 'active') : '';
+            return `<path class="rail-path ${cls}" d="M 29 ${ya} H ${x} V ${yb} H 29" />`;
+          })
+          .join('');
+      }
+
+      function render() {
+        const cur = LAYERS[state.idx];
+        layerTitleEl.textContent = cur.title;
+        layerTagEl.textContent = cur.tag;
+        layerTagEl.classList.toggle('rare', cur.rare);
+
+        mirrorView.querySelectorAll('.m-row').forEach((row) => {
+          const isAct = row.dataset.layer === cur.id;
+          row.classList.toggle('active', isAct && !cur.rare);
+          row.classList.toggle('rare-active', isAct && cur.rare);
+          row.classList.toggle('dim', !isAct);
+        });
+        requestAnimationFrame(drawRails);
+
+        detailEl.innerHTML = `
+          ${cur.lines
+            .map(
+              (n) => `
+            <div class="d-line">
+              <span class="d-num ${cur.rare ? 'rare' : ''}">${n}</span>
+              <div>${SEGMENTS[n].en}</div>
+            </div>
+          `,
+            )
+            .join('')}
+          <div class="chips">
+            ${cur.chips
+              .map(
+                (c) =>
+                  `<span class="chip ${c.rare ? 'rare' : ''}">${c.ar ? `<span class="ar-chip">${c.label}</span>` : c.label}</span>`,
+              )
+              .join('')}
+          </div>
+        `;
+      }
+
+      function setPlaying(on) {
+        state.playing = on;
+        if (state.timer) {
+          clearInterval(state.timer);
+          state.timer = null;
+        }
+        const btn = document.getElementById('playBtn');
+        if (btn) btn.setAttribute('icon', on ? 'pause' : 'play');
+        if (on) {
+          state.timer = setInterval(() => {
+            state.idx = (state.idx + 1) % LAYERS.length;
+            render();
+          }, 3000);
+        }
+      }
+
+      mirrorView.addEventListener('click', (e) => {
+        const hit = e.target.closest('[data-layer]');
+        if (!hit) return;
+        const next = LAYERS.findIndex((l) => l.id === hit.dataset.layer);
+        if (next === -1) return;
+        setPlaying(false);
+        state.idx = next;
+        render();
+      });
+
+      window.addEventListener('resize', drawRails);
+
+      document.addEventListener(
+        'ryugi-ui:ready',
+        () => {
+          document.getElementById('playBtn').addEventListener('click', () => {
+            setPlaying(!state.playing);
+          });
+          setPlaying(state.playing);
+        },
+        { once: true },
+      );
+
+      buildMirror();
+      render();
+      if (state.playing) setPlaying(true);
+    </script>
+  
+<style id="ryugi-offline-shim-style">
+  ryugi-segmented {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px;
+    border-radius: 9px;
+    background: #14191e;
+    border: 1px solid #283038;
+    gap: 2px;
+  }
+  ryugi-segment {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 10px;
+    border-radius: 7px;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: #98a2ad;
+    cursor: pointer;
+    user-select: none;
+    transition: background 180ms ease, color 180ms ease;
+  }
+  ryugi-segment[data-active="true"] {
+    background: #222a32;
+    color: #edf1f5;
+  }
+  ryugi-action-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: #14191e;
+    border: 1px solid #283038;
+    color: #dce2e8;
+    cursor: pointer;
+    user-select: none;
+  }
+  ryugi-action-icon:active {
+    background: #222a32;
+  }
+</style>
+<script id="ryugi-offline-shim-script">
+  (function () {
+    const ICONS = {
+      pause: '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>',
+      play: '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+      'rotate-ccw': '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
+    };
+    function syncSegmented(seg) {
+      const val = seg.getAttribute('value') || '';
+      seg.querySelectorAll('ryugi-segment').forEach((item) => {
+        item.dataset.active = String(item.getAttribute('value') === val);
+      });
+    }
+    function syncIcon(btn) {
+      const name = btn.getAttribute('icon') || 'play';
+      btn.innerHTML = ICONS[name] || ICONS.play;
+    }
+    function boot() {
+      document.querySelectorAll('ryugi-segmented').forEach((seg) => {
+        syncSegmented(seg);
+        seg.addEventListener('click', (e) => {
+          const item = e.target.closest('ryugi-segment');
+          if (!item) return;
+          const next = item.getAttribute('value');
+          seg.setAttribute('value', next);
+          seg.value = next;
+          syncSegmented(seg);
+          seg.dispatchEvent(new CustomEvent('ryugi-change', { bubbles: true, detail: { value: next } }));
+        });
+      });
+      document.querySelectorAll('ryugi-action-icon').forEach((btn) => {
+        syncIcon(btn);
+        new MutationObserver(() => syncIcon(btn)).observe(btn, { attributes: true, attributeFilter: ['icon'] });
+      });
+      document.dispatchEvent(new CustomEvent('ryugi-ui:ready'));
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+    else boot();
+  })();
+</script>
+
+</body>
+</html>
