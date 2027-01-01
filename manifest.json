@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "tag": "data-v1",
+  "repo": "jaheent/alqurandata",
+  "releaseBase": "https://github.com/jaheent/alqurandata/releases/download/data-v1",
+  "packs": {
+    "madani_1441h": {
+      "file": "madani_1441h.zip",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/madani_1441h.zip",
+      "bytes": 103391531,
+      "sha256": "6d21b175d1c7746f4f93c0029bd471ccb926a0157550087b9a10509b22e3fdd0",
+      "pages": 604
+    },
+    "hadith_core": {
+      "file": "hadith_core.db.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith_core.db.gz",
+      "bytes": 13631119,
+      "sha256": "a1eb109e4c5cd74321996c6afcfc10f57fb9970d82ea37c8ffb1282d90ddec8b",
+      "target": "hadith_core.db"
+    },
+    "quran_translations_catalog": {
+      "file": "quran_translations_catalog.json",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran_translations_catalog.json",
+      "bytes": 49679,
+      "sha256": "f2f28d53dfc4fe61d4e3e9b46397a78e34dd5f173635580402973f9bc0f705d4",
+      "count": 123
+    },
+    "hadith_translations_catalog": {
+      "file": "hadith_translations_catalog.json",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith_translations_catalog.json",
+      "bytes": 5518,
+      "sha256": "8f40faa5bbe13cea7bc0758fa6db6e232e37d1724902ee6d0b21b3a34b65d8b4",
+      "count": 14
+    }
+  }
+}

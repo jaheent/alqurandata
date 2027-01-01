@@ -1,0 +1,1235 @@
+{
+  "version": 1,
+  "editions": [
+    {
+      "id": "am.sadiq",
+      "name": "ሳዲቅ & ሳኒ ሐቢብ",
+      "englishName": "Sadiq & Sani Habib",
+      "language": "am",
+      "file": "quran-tr_am.sadiq.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_am.sadiq.json.gz",
+      "bytes": 335955,
+      "sha256": "ed08bbb69ff04bec4181d578f2b0cf2322a8fdb52edeaa2846f6d8de6f0261ec"
+    },
+    {
+      "id": "ar.abdulbasitmurattal",
+      "name": "عبد الباسط عبد الصمد المرتل",
+      "englishName": "Abdul Basit",
+      "language": "ar",
+      "file": "quran-tr_ar.abdulbasitmurattal.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ar.abdulbasitmurattal.json.gz",
+      "bytes": 288072,
+      "sha256": "b2135afdacc9f1e7d3712895ecbdf0fcd58b693f74808ecbcfe646ce96f7ae4b"
+    },
+    {
+      "id": "ar.minshawi",
+      "name": "محمد صديق المنشاوي",
+      "englishName": "Minshawi",
+      "language": "ar",
+      "file": "quran-tr_ar.minshawi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ar.minshawi.json.gz",
+      "bytes": 288072,
+      "sha256": "b2135afdacc9f1e7d3712895ecbdf0fcd58b693f74808ecbcfe646ce96f7ae4b"
+    },
+    {
+      "id": "ar.minshawi-2",
+      "name": "محمد صديق المنشاوي",
+      "englishName": "Minshawi",
+      "language": "ar",
+      "file": "quran-tr_ar.minshawi-2.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ar.minshawi-2.json.gz",
+      "bytes": 288072,
+      "sha256": "b2135afdacc9f1e7d3712895ecbdf0fcd58b693f74808ecbcfe646ce96f7ae4b"
+    },
+    {
+      "id": "ar.minshawimujawwad",
+      "name": "محمد صديق المنشاوي (المجود)",
+      "englishName": "Minshawy (Mujawwad)",
+      "language": "ar",
+      "file": "quran-tr_ar.minshawimujawwad.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ar.minshawimujawwad.json.gz",
+      "bytes": 288072,
+      "sha256": "b2135afdacc9f1e7d3712895ecbdf0fcd58b693f74808ecbcfe646ce96f7ae4b"
+    },
+    {
+      "id": "quran-buck",
+      "name": "Buck",
+      "englishName": "Buck",
+      "language": "ar",
+      "file": "quran-tr_quran-buck.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_quran-buck.json.gz",
+      "bytes": 236253,
+      "sha256": "197aeaf4ffcedc2e9d83df607b493bea264af9bd738fd61516716177b6f2bd20"
+    },
+    {
+      "id": "az.mammadaliyev",
+      "name": "Məmmədəliyev & Bünyadov",
+      "englishName": "Vasim Mammadaliyev and Ziya Bunyadov",
+      "language": "az",
+      "file": "quran-tr_az.mammadaliyev.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_az.mammadaliyev.json.gz",
+      "bytes": 433928,
+      "sha256": "4fe0f73aba4e549f58305c8a6df9997cf5fff1f5e64370f5309d303c94cffa85"
+    },
+    {
+      "id": "az.musayev",
+      "name": "Musayev",
+      "englishName": "Alikhan Musayev",
+      "language": "az",
+      "file": "quran-tr_az.musayev.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_az.musayev.json.gz",
+      "bytes": 298001,
+      "sha256": "cd8885b76723c10ed5ce5313c9aac1ff959be90937a1857a21e7de6ec6ba8dce"
+    },
+    {
+      "id": "ba.mehanovic",
+      "name": "Kur'an - sa prevodom (značenja) na bosanski jezik, utemeljen na Ibn Kesirovom tumačenju, i kratki komentar",
+      "englishName": "Quran translation by Muhamed Mehanovic",
+      "language": "ba",
+      "file": "quran-tr_ba.mehanovic.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ba.mehanovic.json.gz",
+      "bytes": 289632,
+      "sha256": "c030e459fc23d6950683839e69b39c3f24ec684aea035ce116d97644952c5c54"
+    },
+    {
+      "id": "ber.mensur",
+      "name": "At Mensur",
+      "englishName": "At Mensur",
+      "language": "ber",
+      "file": "quran-tr_ber.mensur.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ber.mensur.json.gz",
+      "bytes": 235842,
+      "sha256": "cb5d969373054d768f1f93a194d678fb25a6ff15dfbad5e3d06cda448f1020b8"
+    },
+    {
+      "id": "bg.theophanov",
+      "name": "Теофанов",
+      "englishName": "Tzvetan Theophanov",
+      "language": "bg",
+      "file": "quran-tr_bg.theophanov.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_bg.theophanov.json.gz",
+      "bytes": 302379,
+      "sha256": "4173b68f2db2d264242a5baec9ac24499117472ffdbdc6964887d2ab9cde3594"
+    },
+    {
+      "id": "bn.bengali",
+      "name": "মুহিউদ্দীন খান",
+      "englishName": "Muhiuddin Khan",
+      "language": "bn",
+      "file": "quran-tr_bn.bengali.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_bn.bengali.json.gz",
+      "bytes": 375107,
+      "sha256": "483c004f15d9a0b97b9f0c9c00aa08d8e8cb1f6bf1f86ae71bd275581f98b987"
+    },
+    {
+      "id": "bn.hoque",
+      "name": "জহুরুল হক",
+      "englishName": "Zohurul Hoque",
+      "language": "bn",
+      "file": "quran-tr_bn.hoque.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_bn.hoque.json.gz",
+      "bytes": 395273,
+      "sha256": "524742ebdfcb8a4d10dd0a07cd361d6ca7eeabe6cf2165018be550372a385bf1"
+    },
+    {
+      "id": "bs.korkut",
+      "name": "Korkut",
+      "englishName": "Besim Korkut",
+      "language": "bs",
+      "file": "quran-tr_bs.korkut.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_bs.korkut.json.gz",
+      "bytes": 286813,
+      "sha256": "4d6c542065073fda637ab9df3281398e49b9b73fd506cb0ce5fcc56f5c46b991"
+    },
+    {
+      "id": "bs.mlivo",
+      "name": "Mlivo",
+      "englishName": "Mustafa Mlivo",
+      "language": "bs",
+      "file": "quran-tr_bs.mlivo.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_bs.mlivo.json.gz",
+      "bytes": 263024,
+      "sha256": "b4190f221302fe05da6a33d9c13a2ae48cc553fd76005b052128b766f07c9193"
+    },
+    {
+      "id": "ce.magomedov",
+      "name": "Магомедов",
+      "englishName": "Chechen by Magomedov",
+      "language": "ce",
+      "file": "quran-tr_ce.magomedov.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ce.magomedov.json.gz",
+      "bytes": 340154,
+      "sha256": "05481086eaa0aaee56ac5cb06ffddc19cfac91a213aef1ef334eb90621488cb8"
+    },
+    {
+      "id": "cs.hrbek",
+      "name": "Hrbek",
+      "englishName": "Preklad I. Hrbek",
+      "language": "cs",
+      "file": "quran-tr_cs.hrbek.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_cs.hrbek.json.gz",
+      "bytes": 311947,
+      "sha256": "3709ff7ba15a163bca718ba05c705421cbbabc5050f7309af5f53191d1455736"
+    },
+    {
+      "id": "cs.nykl",
+      "name": "Nykl",
+      "englishName": "A. R. Nykl",
+      "language": "cs",
+      "file": "quran-tr_cs.nykl.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_cs.nykl.json.gz",
+      "bytes": 313870,
+      "sha256": "1a5ea491f24b5bcc536544769a3bcf16e0d90ae975e8d1cf71f7d5c341a84b70"
+    },
+    {
+      "id": "de.aburida",
+      "name": "Abu Rida",
+      "englishName": "Abu Rida Muhammad ibn Ahmad ibn Rassoul",
+      "language": "de",
+      "file": "quran-tr_de.aburida.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_de.aburida.json.gz",
+      "bytes": 323303,
+      "sha256": "4493cc1145b6cf01ab93f6081b5d884424f267f95c7bde512dc563a59a2cb15e"
+    },
+    {
+      "id": "de.bubenheim",
+      "name": "Bubenheim & Elyas",
+      "englishName": "A. S. F. Bubenheim and N. Elyas",
+      "language": "de",
+      "file": "quran-tr_de.bubenheim.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_de.bubenheim.json.gz",
+      "bytes": 315853,
+      "sha256": "728bec683c0660166b86e56141681cca50ec5389dfdca4eec32276861d7cf307"
+    },
+    {
+      "id": "de.khoury",
+      "name": "Khoury",
+      "englishName": "Adel Theodor Khoury",
+      "language": "de",
+      "file": "quran-tr_de.khoury.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_de.khoury.json.gz",
+      "bytes": 303017,
+      "sha256": "dcac20b4bd2b49668fc81f77e6e5ed511fae12e0af731742f7b0562903a5596f"
+    },
+    {
+      "id": "de.zaidan",
+      "name": "Zaidan",
+      "englishName": "Amir Zaidan",
+      "language": "de",
+      "file": "quran-tr_de.zaidan.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_de.zaidan.json.gz",
+      "bytes": 315913,
+      "sha256": "5dbab74b4f17ad9be1e6824f46d72258a1a031de7f4a32f320a11d229b122a30"
+    },
+    {
+      "id": "dv.divehi",
+      "name": "ދިވެހި",
+      "englishName": "Office of the President of Maldives",
+      "language": "dv",
+      "file": "quran-tr_dv.divehi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_dv.divehi.json.gz",
+      "bytes": 433595,
+      "sha256": "637a25484b14583069dd06d674ce9a7bc351874e3bb0121f78d80cfe72da9db9"
+    },
+    {
+      "id": "en.ahmedali",
+      "name": "Ahmed Ali",
+      "englishName": "Ahmed Ali",
+      "language": "en",
+      "file": "quran-tr_en.ahmedali.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.ahmedali.json.gz",
+      "bytes": 285142,
+      "sha256": "ff9b8aaea2c1f552d40a9792573116908a56ca579c9df86d8c85d2d842038191"
+    },
+    {
+      "id": "en.ahmedraza",
+      "name": "Ahmed Raza Khan",
+      "englishName": "Ahmed Raza Khan",
+      "language": "en",
+      "file": "quran-tr_en.ahmedraza.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.ahmedraza.json.gz",
+      "bytes": 298393,
+      "sha256": "7b3f22f42f30c3c9311ecf94cf2fee1de1c970d2f29685cbfbae625a2c2af2ff"
+    },
+    {
+      "id": "en.arberry",
+      "name": "Arberry",
+      "englishName": "A. J. Arberry",
+      "language": "en",
+      "file": "quran-tr_en.arberry.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.arberry.json.gz",
+      "bytes": 263492,
+      "sha256": "faf92eeb9e2583ab4215850b0502b7dac0575cc8e76892afaaec49a43865b0d6"
+    },
+    {
+      "id": "en.asad",
+      "name": "Asad",
+      "englishName": "Muhammad Asad",
+      "language": "en",
+      "file": "quran-tr_en.asad.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.asad.json.gz",
+      "bytes": 379529,
+      "sha256": "0f5c92bbde58c9ccec2cf06d6d959ba024de37b05b3a35eb5e6cda85026abb86"
+    },
+    {
+      "id": "en.daryabadi",
+      "name": "Daryabadi",
+      "englishName": "Abdul Majid Daryabadi",
+      "language": "en",
+      "file": "quran-tr_en.daryabadi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.daryabadi.json.gz",
+      "bytes": 279092,
+      "sha256": "2353b68014ce47020aa1938cb1809a2401092d5607f9a5b3094757f671825f80"
+    },
+    {
+      "id": "en.hilali",
+      "name": "Hilali & Khan",
+      "englishName": "Muhammad Taqi-ud-Din al-Hilali and Muhammad Muhsin Khan",
+      "language": "en",
+      "file": "quran-tr_en.hilali.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.hilali.json.gz",
+      "bytes": 370448,
+      "sha256": "f4d08a5efb1e6b3b3b9f4d2eadb1308b636979d2c6814e283fcfe5ea685e21ee"
+    },
+    {
+      "id": "en.itani",
+      "name": "Clear Qur'an - Talal Itani",
+      "englishName": "Clear Qur'an by Talal Itani",
+      "language": "en",
+      "file": "quran-tr_en.itani.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.itani.json.gz",
+      "bytes": 262214,
+      "sha256": "b03455ebbe4248cf6a88adda72a1c11e7fa3c0569c516f7741db119d2c7ead79"
+    },
+    {
+      "id": "en.maududi",
+      "name": "Maududi",
+      "englishName": "Abul Ala Maududi",
+      "language": "en",
+      "file": "quran-tr_en.maududi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.maududi.json.gz",
+      "bytes": 323079,
+      "sha256": "fefb7c0bf5ffa4f2ebf8340142c58711613b850564d76993d5cc204081ad6c38"
+    },
+    {
+      "id": "en.mubarakpuri",
+      "name": "Mubarakpuri",
+      "englishName": "Mubarakpuri",
+      "language": "en",
+      "file": "quran-tr_en.mubarakpuri.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.mubarakpuri.json.gz",
+      "bytes": 298371,
+      "sha256": "a1112f6caaa6377bca86abc1357c6b9f5fcd84c64d6dcd02ede07dc4d067e445"
+    },
+    {
+      "id": "en.pickthall",
+      "name": "Pickthall",
+      "englishName": "Mohammed Marmaduke William Pickthall",
+      "language": "en",
+      "file": "quran-tr_en.pickthall.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.pickthall.json.gz",
+      "bytes": 285554,
+      "sha256": "d073aa5fc3b08e227e1c4d97ea884290b07ba731c38b31472e47cc8530a95f1e"
+    },
+    {
+      "id": "en.qarai",
+      "name": "Qarai",
+      "englishName": "Qarai",
+      "language": "en",
+      "file": "quran-tr_en.qarai.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.qarai.json.gz",
+      "bytes": 277624,
+      "sha256": "dd3e2d737721b8a167cb5bc7f76cc23b035582e7e883c12228b7df206c5dbb84"
+    },
+    {
+      "id": "en.qaribullah",
+      "name": "Qaribullah & Darwish",
+      "englishName": "Hasan al-Fatih Qaribullah and Ahmad Darwish",
+      "language": "en",
+      "file": "quran-tr_en.qaribullah.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.qaribullah.json.gz",
+      "bytes": 268215,
+      "sha256": "3844916ef9880d81f39e64b741d2a82b33b5f745514182b0f17f93348916db99"
+    },
+    {
+      "id": "en.sarwar",
+      "name": "Sarwar",
+      "englishName": "Muhammad Sarwar",
+      "language": "en",
+      "file": "quran-tr_en.sarwar.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.sarwar.json.gz",
+      "bytes": 283528,
+      "sha256": "c51c29e4b22423efdde0411e51261db9069573c37faf96e6c92c5112b9aa6226"
+    },
+    {
+      "id": "en.shakir",
+      "name": "Shakir",
+      "englishName": "Mohammad Habib Shakir",
+      "language": "en",
+      "file": "quran-tr_en.shakir.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.shakir.json.gz",
+      "bytes": 276325,
+      "sha256": "3bf376cc49d398a78ea6792939f59d2a375a546b8e78584d2b0ed56089cf42d3"
+    },
+    {
+      "id": "en.wahiduddin",
+      "name": "Wahiduddin Khan",
+      "englishName": "Wahiduddin Khan",
+      "language": "en",
+      "file": "quran-tr_en.wahiduddin.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.wahiduddin.json.gz",
+      "bytes": 294635,
+      "sha256": "d15859ae27641c4c467fe4b42528efec690a0f401e8fb8be5309358d003cfd9b"
+    },
+    {
+      "id": "en.yusufali",
+      "name": "Yusuf Ali",
+      "englishName": "Abdullah Yusuf Ali",
+      "language": "en",
+      "file": "quran-tr_en.yusufali.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_en.yusufali.json.gz",
+      "bytes": 329102,
+      "sha256": "a502acb70ba6e6e88eaee401cdaff900bdf596a27c0cb927c9f2544a8cf2b435"
+    },
+    {
+      "id": "es.asad",
+      "name": "Asad",
+      "englishName": "Muhammad Asad - Abdurrasak Pérez",
+      "language": "es",
+      "file": "quran-tr_es.asad.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_es.asad.json.gz",
+      "bytes": 379573,
+      "sha256": "372b8385db0616506c8dd12ba2a86a8d29ade780d20b63e5eff3f2c0f6e7068e"
+    },
+    {
+      "id": "es.bornez",
+      "name": "Bornez",
+      "englishName": "Bornez",
+      "language": "es",
+      "file": "quran-tr_es.bornez.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_es.bornez.json.gz",
+      "bytes": 289480,
+      "sha256": "991ab0fba08e462a199e363fee1e97101b5c043bd98f8946e1e70e579da7fc8b"
+    },
+    {
+      "id": "es.cortes",
+      "name": "Cortes",
+      "englishName": "Julio Cortes",
+      "language": "es",
+      "file": "quran-tr_es.cortes.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_es.cortes.json.gz",
+      "bytes": 272429,
+      "sha256": "228cb8b0a088101017cf79c3055895466bcebdc82ce62186a61c2158021eb75b"
+    },
+    {
+      "id": "es.garcia",
+      "name": "Garcia",
+      "englishName": "Garcia",
+      "language": "es",
+      "file": "quran-tr_es.garcia.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_es.garcia.json.gz",
+      "bytes": 314666,
+      "sha256": "bf196db6f7ce876fe18c5688e454dc0aedb6dac927dd5d8c80a3c5047d2bec11"
+    },
+    {
+      "id": "fa.ansarian",
+      "name": "انصاریان",
+      "englishName": "Hussain Ansarian",
+      "language": "fa",
+      "file": "quran-tr_fa.ansarian.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.ansarian.json.gz",
+      "bytes": 412230,
+      "sha256": "a8b5bfb86473cea6e282c509e317d147d30de64dfcfad661c385a9b633220535"
+    },
+    {
+      "id": "fa.ayati",
+      "name": "آیتی",
+      "englishName": "AbdolMohammad Ayati",
+      "language": "fa",
+      "file": "quran-tr_fa.ayati.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.ayati.json.gz",
+      "bytes": 291044,
+      "sha256": "01dd14eb2900c84f000ede5a9f587c799667805217e1201746875d77bf177eae"
+    },
+    {
+      "id": "fa.bahrampour",
+      "name": "بهرام پور",
+      "englishName": "Abolfazl Bahrampour",
+      "language": "fa",
+      "file": "quran-tr_fa.bahrampour.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.bahrampour.json.gz",
+      "bytes": 311080,
+      "sha256": "00a5e2e86f2bfcb75156d905e50d5be27625f181c9a013dec0c1814c8c5f6f69"
+    },
+    {
+      "id": "fa.fooladvand",
+      "name": "فولادوند",
+      "englishName": "Mohammad Mahdi Fooladvand",
+      "language": "fa",
+      "file": "quran-tr_fa.fooladvand.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.fooladvand.json.gz",
+      "bytes": 334119,
+      "sha256": "b125555df6dad87a4ba2bbf5cd4a80dd5bb6aa37ef14f4eb89558de7d9b99c42"
+    },
+    {
+      "id": "fa.gharaati",
+      "name": "قرائتی",
+      "englishName": "Mohsen Gharaati",
+      "language": "fa",
+      "file": "quran-tr_fa.gharaati.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.gharaati.json.gz",
+      "bytes": 375709,
+      "sha256": "5ccb2e3250783093d01e1f595b17e45529fe8cb8d9dbf1f91dd57d46affd0951"
+    },
+    {
+      "id": "fa.ghomshei",
+      "name": "الهی قمشه‌ای",
+      "englishName": "Mahdi Elahi Ghomshei",
+      "language": "fa",
+      "file": "quran-tr_fa.ghomshei.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.ghomshei.json.gz",
+      "bytes": 418938,
+      "sha256": "48fd1882ad31d81a24fcd3caf0b0e31a41af36a1e5f553b6f2583730330deb55"
+    },
+    {
+      "id": "fa.hedayatfarfooladvand",
+      "name": "فولادوند (با صدای هدایت‌فر)",
+      "englishName": "Fooladvand (read by Hedayatfar)",
+      "language": "fa",
+      "file": "quran-tr_fa.hedayatfarfooladvand.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.hedayatfarfooladvand.json.gz",
+      "bytes": 288072,
+      "sha256": "b2135afdacc9f1e7d3712895ecbdf0fcd58b693f74808ecbcfe646ce96f7ae4b"
+    },
+    {
+      "id": "fa.khorramdel",
+      "name": "خرمدل",
+      "englishName": "Mostafa Khorramdel",
+      "language": "fa",
+      "file": "quran-tr_fa.khorramdel.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.khorramdel.json.gz",
+      "bytes": 1338834,
+      "sha256": "1741444a696cbb12180322183ad8ab9b1e944ab3cc65a7d9f3f01d990d134f96"
+    },
+    {
+      "id": "fa.khorramshahi",
+      "name": "خرمشاهی",
+      "englishName": "Baha'oddin Khorramshahi",
+      "language": "fa",
+      "file": "quran-tr_fa.khorramshahi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.khorramshahi.json.gz",
+      "bytes": 309612,
+      "sha256": "96c22a9a49d7cbaa87756ab4144b9ed04b5f71430cfa7869c301738650ae5a66"
+    },
+    {
+      "id": "fa.makarem",
+      "name": "مکارم شیرازی",
+      "englishName": "Naser Makarem Shirazi",
+      "language": "fa",
+      "file": "quran-tr_fa.makarem.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.makarem.json.gz",
+      "bytes": 382208,
+      "sha256": "d8934baef629a5aac9e3caa1dc33dc4f2f5089047feeb01b7b65237459174223"
+    },
+    {
+      "id": "fa.moezzi",
+      "name": "معزی",
+      "englishName": "Mohammad Kazem Moezzi",
+      "language": "fa",
+      "file": "quran-tr_fa.moezzi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.moezzi.json.gz",
+      "bytes": 260133,
+      "sha256": "17a0d1d4f23bf9b45dc8c9acd8fd4eeae0ccb4925460c59b5d91f30f8e7b2cb0"
+    },
+    {
+      "id": "fa.mojtabavi",
+      "name": "مجتبوی",
+      "englishName": "Sayyed Jalaloddin Mojtabavi",
+      "language": "fa",
+      "file": "quran-tr_fa.mojtabavi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.mojtabavi.json.gz",
+      "bytes": 341287,
+      "sha256": "0d3f862de321d01f43247a96df829be6fbd830bb7e954faca61de454e6dd959a"
+    },
+    {
+      "id": "fa.sadeqi",
+      "name": "صادقی تهرانی",
+      "englishName": "Mohammad Sadeqi Tehrani",
+      "language": "fa",
+      "file": "quran-tr_fa.sadeqi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.sadeqi.json.gz",
+      "bytes": 377805,
+      "sha256": "d9f5933ccb6a61d956c7cd3a1d906570dc5f966de75ec1b0931d48f8e5926aa4"
+    },
+    {
+      "id": "fa.safavi",
+      "name": "صفوی",
+      "englishName": "Mohammad Reza Safavi",
+      "language": "fa",
+      "file": "quran-tr_fa.safavi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fa.safavi.json.gz",
+      "bytes": 470759,
+      "sha256": "6fe613b5ce9e58a35144e2bdc4b193186ad5a364050e66f33e1f8ccf9201196a"
+    },
+    {
+      "id": "fr.hamidullah",
+      "name": "Hamidullah",
+      "englishName": "Muhammad Hamidullah",
+      "language": "fr",
+      "file": "quran-tr_fr.hamidullah.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_fr.hamidullah.json.gz",
+      "bytes": 318969,
+      "sha256": "b03098462d0324c68111ac7fa585bd1eeed7b07bf3770ed5fb0d545978a96d87"
+    },
+    {
+      "id": "ha.gumi",
+      "name": "Gumi",
+      "englishName": "Abubakar Mahmoud Gumi",
+      "language": "ha",
+      "file": "quran-tr_ha.gumi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ha.gumi.json.gz",
+      "bytes": 283977,
+      "sha256": "96f789f0e1c34ae36c892ac58b8c08941ff625cebc5e25a53f58184ee4a4b5ab"
+    },
+    {
+      "id": "hi.farooq",
+      "name": "फ़ारूक़ ख़ान & अहमद",
+      "englishName": "Muhammad Farooq Khan and Muhammad Ahmed",
+      "language": "hi",
+      "file": "quran-tr_hi.farooq.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_hi.farooq.json.gz",
+      "bytes": 399514,
+      "sha256": "dd187992fa804fe7934ce29bbb4c708976b48d09cc034a6b6bbb1890209da244"
+    },
+    {
+      "id": "hi.hindi",
+      "name": "फ़ारूक़ ख़ान & नदवी",
+      "englishName": "Suhel Farooq Khan and Saifur Rahman Nadwi",
+      "language": "hi",
+      "file": "quran-tr_hi.hindi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_hi.hindi.json.gz",
+      "bytes": 463880,
+      "sha256": "8b2dad2eeeb2ca31cd3f65ba9d2f0465cd238a6d94d36556c6086f6429d323e2"
+    },
+    {
+      "id": "id.indonesian",
+      "name": "Bahasa Indonesia",
+      "englishName": "Unknown",
+      "language": "id",
+      "file": "quran-tr_id.indonesian.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_id.indonesian.json.gz",
+      "bytes": 318288,
+      "sha256": "382a5be05ed6c2ceff9a9a5e8f1d5bf581e4fd20da6a9219ba95a90911c5b87e"
+    },
+    {
+      "id": "id.jalalayn",
+      "name": "Tafsir Jalalayn",
+      "englishName": "Tafsir Jalalayn",
+      "language": "id",
+      "file": "quran-tr_id.jalalayn.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_id.jalalayn.json.gz",
+      "bytes": 806495,
+      "sha256": "67dddc9fbe7efebcac995fef3a3287de840fceff4a20c9e7f6911d348297e0a6"
+    },
+    {
+      "id": "id.muntakhab",
+      "name": "Quraish Shihab",
+      "englishName": "Muhammad Quraish Shihab et al.",
+      "language": "id",
+      "file": "quran-tr_id.muntakhab.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_id.muntakhab.json.gz",
+      "bytes": 704760,
+      "sha256": "872fba1a9d8f61c00a55741fe4b9f56a9970884af7bd36a95e48636a76674389"
+    },
+    {
+      "id": "it.piccardo",
+      "name": "Piccardo",
+      "englishName": "Hamza Roberto Piccardo",
+      "language": "it",
+      "file": "quran-tr_it.piccardo.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_it.piccardo.json.gz",
+      "bytes": 289083,
+      "sha256": "0e073cce46d4cbaa33f0d9a2a563932286ef791cd2f5b6eb0e008adec9a2ff09"
+    },
+    {
+      "id": "ja.japanese",
+      "name": "Japanese",
+      "englishName": "Unknown",
+      "language": "ja",
+      "file": "quran-tr_ja.japanese.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ja.japanese.json.gz",
+      "bytes": 349020,
+      "sha256": "42dae1b730999b760d61f806d46e717ae39455e739f0fb1f8ead4677af692749"
+    },
+    {
+      "id": "ko.korean",
+      "name": "Korean",
+      "englishName": "Unknown",
+      "language": "ko",
+      "file": "quran-tr_ko.korean.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ko.korean.json.gz",
+      "bytes": 316876,
+      "sha256": "e1258ccf1fe207cfe4b54c74b8d5d250d337ac9b15bcfe9aad9788cb1bcafcef"
+    },
+    {
+      "id": "ku.asan",
+      "name": "ته‌فسیری ئاسان",
+      "englishName": "Burhan Muhammad-Amin",
+      "language": "ku",
+      "file": "quran-tr_ku.asan.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ku.asan.json.gz",
+      "bytes": 550963,
+      "sha256": "d72a502b2f1fe2c6bd916bcb719aede3d1a666e0a1e982f30895cc7670b8b5af"
+    },
+    {
+      "id": "ml.abdulhameed",
+      "name": "അബ്ദുല്‍ ഹമീദ് & പറപ്പൂര്‍",
+      "englishName": "Cheriyamundam Abdul Hameed and Kunhi Mohammed Parappoor",
+      "language": "ml",
+      "file": "quran-tr_ml.abdulhameed.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ml.abdulhameed.json.gz",
+      "bytes": 451024,
+      "sha256": "4fe1a7ddee62ef173bf409860d395d4ac4e8bdc198af5db84e95fb5d25879bdb"
+    },
+    {
+      "id": "ml.karakunnu",
+      "name": "കാരകുന്ന് & എളയാവൂര്",
+      "englishName": "Karakunnu & Elayavoor",
+      "language": "ml",
+      "file": "quran-tr_ml.karakunnu.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ml.karakunnu.json.gz",
+      "bytes": 430300,
+      "sha256": "a51047df1ce589610cbe863426daa3588d835e0e415287cc4317a4465f65d8c4"
+    },
+    {
+      "id": "ms.basmeih",
+      "name": "Basmeih",
+      "englishName": "Abdullah Muhammad Basmeih",
+      "language": "ms",
+      "file": "quran-tr_ms.basmeih.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ms.basmeih.json.gz",
+      "bytes": 410965,
+      "sha256": "4b8f29482e5187b0fdc7ebe6bbea51252b4cda32f9b11928e4fad68d4b6d967f"
+    },
+    {
+      "id": "my.ghazi",
+      "name": "Ghazi Muhammed Hashim",
+      "englishName": "Translation by Ghazi Muhammed Hashim",
+      "language": "my",
+      "file": "quran-tr_my.ghazi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_my.ghazi.json.gz",
+      "bytes": 712003,
+      "sha256": "6b105978815ea02b80b06045fab2750fb44595a824717838c043f942449dfaee"
+    },
+    {
+      "id": "nl.keyzer",
+      "name": "Keyzer",
+      "englishName": "Salomo Keyzer",
+      "language": "nl",
+      "file": "quran-tr_nl.keyzer.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_nl.keyzer.json.gz",
+      "bytes": 324928,
+      "sha256": "b1654acfc85f1becb2ff53c85448d250a9d8311c42557e3d5740d245c341ba6c"
+    },
+    {
+      "id": "nl.leemhuis",
+      "name": "Leemhuis",
+      "englishName": "Leemhuis",
+      "language": "nl",
+      "file": "quran-tr_nl.leemhuis.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_nl.leemhuis.json.gz",
+      "bytes": 285682,
+      "sha256": "6e60955fbcbe94f1115ac367623a6b8ec40bba41c33cee0886edc806583e1347"
+    },
+    {
+      "id": "nl.siregar",
+      "name": "Siregar",
+      "englishName": "Siregar",
+      "language": "nl",
+      "file": "quran-tr_nl.siregar.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_nl.siregar.json.gz",
+      "bytes": 305986,
+      "sha256": "927ae03e08a53be618a74f6f83e86a66f16bf9b159ebb8a3f5fffa7423b55e6b"
+    },
+    {
+      "id": "no.berg",
+      "name": "Einar Berg",
+      "englishName": "Einar Berg",
+      "language": "no",
+      "file": "quran-tr_no.berg.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_no.berg.json.gz",
+      "bytes": 263277,
+      "sha256": "46d0b4ddb1f272ddc61d0f0700d63f4292a5ce485a1378e763106fd1435d105e"
+    },
+    {
+      "id": "pl.bielawskiego",
+      "name": "Bielawskiego",
+      "englishName": "Józefa Bielawskiego",
+      "language": "pl",
+      "file": "quran-tr_pl.bielawskiego.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_pl.bielawskiego.json.gz",
+      "bytes": 304863,
+      "sha256": "3fd1c955712405e410055cc58da7bcfdcb53578a88f4bc08f5218c02cebe33d3"
+    },
+    {
+      "id": "ps.abdulwali",
+      "name": "عبدالولي",
+      "englishName": "Abdul Wali",
+      "language": "ps",
+      "file": "quran-tr_ps.abdulwali.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ps.abdulwali.json.gz",
+      "bytes": 368064,
+      "sha256": "93d304d0a38c0c8ef20187fbe7630ce60a8f0a93fbb37b9f94ab3d8c8e946f6f"
+    },
+    {
+      "id": "pt.elhayek",
+      "name": "El-Hayek",
+      "englishName": "Samir El-Hayek",
+      "language": "pt",
+      "file": "quran-tr_pt.elhayek.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_pt.elhayek.json.gz",
+      "bytes": 297024,
+      "sha256": "9e3377267aead1e1ac95dfafdf863b49428c8e992f31b05a140499793a49fc84"
+    },
+    {
+      "id": "ro.grigore",
+      "name": "Grigore",
+      "englishName": "George Grigore",
+      "language": "ro",
+      "file": "quran-tr_ro.grigore.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ro.grigore.json.gz",
+      "bytes": 276058,
+      "sha256": "246054d789bb8a0d6fb8c303eb03b04b0c570bcf7ae68107fc3395e67409281e"
+    },
+    {
+      "id": "ru.abuadel",
+      "name": "Абу Адель",
+      "englishName": "Abu Adel",
+      "language": "ru",
+      "file": "quran-tr_ru.abuadel.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ru.abuadel.json.gz",
+      "bytes": 697264,
+      "sha256": "14dc4be215cf9a51db71b5f04e3ac4d34820f7be8e261a8f50ab8a4510be3c65"
+    },
+    {
+      "id": "ru.krachkovsky",
+      "name": "Крачковский",
+      "englishName": "Ignaty Yulianovich Krachkovsky",
+      "language": "ru",
+      "file": "quran-tr_ru.krachkovsky.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ru.krachkovsky.json.gz",
+      "bytes": 315248,
+      "sha256": "1ca1a539d61bea5bb69df344cb283738b607bf70abc17002cfce91d106c2a77d"
+    },
+    {
+      "id": "ru.kuliev",
+      "name": "Кулиев",
+      "englishName": "Elmir Kuliev",
+      "language": "ru",
+      "file": "quran-tr_ru.kuliev.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ru.kuliev.json.gz",
+      "bytes": 343403,
+      "sha256": "3c81099ad74a4d6e42637c6c34d91a34bf3054487699e166c53a6ae39a8c5ccd"
+    },
+    {
+      "id": "ru.kuliev-alsaadi",
+      "name": "Кулиев + ас-Саади",
+      "englishName": "Kuliev & as-Saadi",
+      "language": "ru",
+      "file": "quran-tr_ru.kuliev-alsaadi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ru.kuliev-alsaadi.json.gz",
+      "bytes": 2355440,
+      "sha256": "30ee97ab2cdf01822f4df089a94456fffc5cca370a61608c65784a4c93c3aa81"
+    },
+    {
+      "id": "ru.muntahab",
+      "name": "Аль-Мунтахаб",
+      "englishName": "Ministry of Awqaf, Egypt",
+      "language": "ru",
+      "file": "quran-tr_ru.muntahab.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ru.muntahab.json.gz",
+      "bytes": 762174,
+      "sha256": "12fa5e114f6ff9a4daa72cda9c22e53f292eb01bb5324e81174decb82a9717df"
+    },
+    {
+      "id": "ru.osmanov",
+      "name": "Османов",
+      "englishName": "Magomed-Nuri Osmanovich Osmanov",
+      "language": "ru",
+      "file": "quran-tr_ru.osmanov.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ru.osmanov.json.gz",
+      "bytes": 382531,
+      "sha256": "aefeb3a1edf02e5cf8c245340a7c5c15042b13a37fe2cb1e793c21ccfade468f"
+    },
+    {
+      "id": "ru.porokhova",
+      "name": "Порохова",
+      "englishName": "V. Porokhova",
+      "language": "ru",
+      "file": "quran-tr_ru.porokhova.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ru.porokhova.json.gz",
+      "bytes": 422050,
+      "sha256": "c6b167783c49a09e60f5026654aad6361181918b0148d6ac2b677f778b1cd2bc"
+    },
+    {
+      "id": "ru.sablukov",
+      "name": "Саблуков",
+      "englishName": "Gordy Semyonovich Sablukov",
+      "language": "ru",
+      "file": "quran-tr_ru.sablukov.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ru.sablukov.json.gz",
+      "bytes": 351827,
+      "sha256": "d2441181e9e5bdca6f7e2c8b9467fe550d6d9b7322be15f684e1b5a3a280dc0f"
+    },
+    {
+      "id": "sd.amroti",
+      "name": "امروٽي",
+      "englishName": "Taj Mehmood Amroti",
+      "language": "sd",
+      "file": "quran-tr_sd.amroti.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_sd.amroti.json.gz",
+      "bytes": 337847,
+      "sha256": "a99886384e90f5cfcf6f1fdba999a27cb3ba230ec43e908c8f8e3f35614f8f28"
+    },
+    {
+      "id": "si.naseemismail",
+      "name": "Naseem Ismail",
+      "englishName": "Naseem Isamil and Masoor Maulana, Kaleel",
+      "language": "si",
+      "file": "quran-tr_si.naseemismail.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_si.naseemismail.json.gz",
+      "bytes": 522190,
+      "sha256": "ee4c57215ea9162d8ec808ab1a6b013ae9e347d7c6fe7b047a5b88d6b8077be1"
+    },
+    {
+      "id": "so.abduh",
+      "name": "Abduh",
+      "englishName": "Mahmud Muhammad Abduh",
+      "language": "so",
+      "file": "quran-tr_so.abduh.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_so.abduh.json.gz",
+      "bytes": 277922,
+      "sha256": "899a52f630c70a76fa496abdd17832ad493fc4485cb634553b27f7bfbcb43530"
+    },
+    {
+      "id": "sq.ahmeti",
+      "name": "Sherif Ahmeti",
+      "englishName": "Sherif Ahmeti",
+      "language": "sq",
+      "file": "quran-tr_sq.ahmeti.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_sq.ahmeti.json.gz",
+      "bytes": 333554,
+      "sha256": "ccb27d48e2465025ff8fbf6c18e83aeee5122e1a7ce1b7cda3b69bec57997e99"
+    },
+    {
+      "id": "sq.mehdiu",
+      "name": "Feti Mehdiu",
+      "englishName": "Feti Mehdiu",
+      "language": "sq",
+      "file": "quran-tr_sq.mehdiu.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_sq.mehdiu.json.gz",
+      "bytes": 295125,
+      "sha256": "733db263ecae6c78c7427a91744e4ce8ec0359b6cc1b649255ac17b286e88b7c"
+    },
+    {
+      "id": "sq.nahi",
+      "name": "Efendi Nahi",
+      "englishName": "Hasan Efendi Nahi",
+      "language": "sq",
+      "file": "quran-tr_sq.nahi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_sq.nahi.json.gz",
+      "bytes": 329001,
+      "sha256": "cfa2f79c467ee42fc0482f50573355b1606819b38a5b5392a81c8b4429aa817f"
+    },
+    {
+      "id": "sv.bernstrom",
+      "name": "Bernström",
+      "englishName": "Knut Bernström",
+      "language": "sv",
+      "file": "quran-tr_sv.bernstrom.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_sv.bernstrom.json.gz",
+      "bytes": 358482,
+      "sha256": "cc62840cae53a0579588e212c36492112eaaf23041239c70c1470c32c303e8a8"
+    },
+    {
+      "id": "sw.barwani",
+      "name": "Al-Barwani",
+      "englishName": "Ali Muhsin Al-Barwani",
+      "language": "sw",
+      "file": "quran-tr_sw.barwani.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_sw.barwani.json.gz",
+      "bytes": 258961,
+      "sha256": "010403f686293cfeec76bcc4e48e2385cfda5103d18a6af12b99000e886ce462"
+    },
+    {
+      "id": "ta.tamil",
+      "name": "ஜான் டிரஸ்ட்",
+      "englishName": "Jan Turst Foundation",
+      "language": "ta",
+      "file": "quran-tr_ta.tamil.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ta.tamil.json.gz",
+      "bytes": 505613,
+      "sha256": "580eca3070a02765c1a7e84b97d3f1aa548953c28d4bbb20b2a1dff6ea7d1c46"
+    },
+    {
+      "id": "tg.ayati",
+      "name": "Оятӣ",
+      "englishName": "AbdolMohammad Ayati",
+      "language": "tg",
+      "file": "quran-tr_tg.ayati.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tg.ayati.json.gz",
+      "bytes": 322726,
+      "sha256": "e75dc60fb20030b779376729c2887d2e9c3c7297e0decd39d1bde73ac8f64aa8"
+    },
+    {
+      "id": "th.thai",
+      "name": "ภาษาไทย",
+      "englishName": "King Fahad Quran Complex",
+      "language": "th",
+      "file": "quran-tr_th.thai.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_th.thai.json.gz",
+      "bytes": 406540,
+      "sha256": "94637ee67d8740d66292f4717b117cd09d349408712bb05dfb24523cfb31ab2a"
+    },
+    {
+      "id": "tr.ates",
+      "name": "Süleyman Ateş",
+      "englishName": "Suleyman Ates",
+      "language": "tr",
+      "file": "quran-tr_tr.ates.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tr.ates.json.gz",
+      "bytes": 315330,
+      "sha256": "0728d63b2f831d6e3f07c8be0d3c7ca37cdb642ae27b2acdd399bc2fcf9dd823"
+    },
+    {
+      "id": "tr.bulac",
+      "name": "Alİ Bulaç",
+      "englishName": "Alİ Bulaç",
+      "language": "tr",
+      "file": "quran-tr_tr.bulac.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tr.bulac.json.gz",
+      "bytes": 323032,
+      "sha256": "fbed23be76c587861ba3a1120afc6d1b3284ee98ab62e4a42bf5cdf6c410ffaf"
+    },
+    {
+      "id": "tr.diyanet",
+      "name": "Diyanet İşleri",
+      "englishName": "Diyanet Isleri",
+      "language": "tr",
+      "file": "quran-tr_tr.diyanet.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tr.diyanet.json.gz",
+      "bytes": 283871,
+      "sha256": "0dbceb2756d57cf22d717281f2d75fea53ae0a5b3f79280affd090abc88cfda9"
+    },
+    {
+      "id": "tr.golpinarli",
+      "name": "Abdulbakî Gölpınarlı",
+      "englishName": "Abdulbaki Golpinarli",
+      "language": "tr",
+      "file": "quran-tr_tr.golpinarli.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tr.golpinarli.json.gz",
+      "bytes": 298174,
+      "sha256": "988faa830d0d474e36400766fd999a7e6e04a4d30a62644b15f46c9adf3e5f2f"
+    },
+    {
+      "id": "tr.ozturk",
+      "name": "Öztürk",
+      "englishName": "Yasar Nuri Ozturk",
+      "language": "tr",
+      "file": "quran-tr_tr.ozturk.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tr.ozturk.json.gz",
+      "bytes": 321118,
+      "sha256": "f7d0c52d12571415ad5f5df9a581124b11e9439a8886da677751fa30b2659692"
+    },
+    {
+      "id": "tr.vakfi",
+      "name": "Diyanet Vakfı",
+      "englishName": "Diyanet Vakfi",
+      "language": "tr",
+      "file": "quran-tr_tr.vakfi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tr.vakfi.json.gz",
+      "bytes": 321035,
+      "sha256": "47239f1f2de53fea443009c1839f095923e67a72a05a41b54b1b3c3c1402125c"
+    },
+    {
+      "id": "tr.vakfi-audio",
+      "name": "Diyanet Vakfı",
+      "englishName": "Diyanet Vakfı",
+      "language": "tr",
+      "file": "quran-tr_tr.vakfi-audio.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tr.vakfi-audio.json.gz",
+      "bytes": 288072,
+      "sha256": "b2135afdacc9f1e7d3712895ecbdf0fcd58b693f74808ecbcfe646ce96f7ae4b"
+    },
+    {
+      "id": "tr.yazir",
+      "name": "Elmalılı Hamdi Yazır",
+      "englishName": "Elmalili Hamdi Yazir",
+      "language": "tr",
+      "file": "quran-tr_tr.yazir.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tr.yazir.json.gz",
+      "bytes": 320911,
+      "sha256": "95d50d9aaff9393bc845ae00ccf818a3f6fbd5def6cd644b0583521fe10b8c0a"
+    },
+    {
+      "id": "tr.yildirim",
+      "name": "Suat Yıldırım",
+      "englishName": "Suat Yildirim",
+      "language": "tr",
+      "file": "quran-tr_tr.yildirim.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tr.yildirim.json.gz",
+      "bytes": 409454,
+      "sha256": "b4205779e25e15873558f04fd6a65424bf21786ad551677fd1f7d8f70c0cf9cd"
+    },
+    {
+      "id": "tr.yuksel",
+      "name": "Edip Yüksel",
+      "englishName": "Edip Yüksel",
+      "language": "tr",
+      "file": "quran-tr_tr.yuksel.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tr.yuksel.json.gz",
+      "bytes": 274268,
+      "sha256": "297f2cdf751920c499b959f8580bacd5571562186c54111c4ede1a4268adbaba"
+    },
+    {
+      "id": "tt.nugman",
+      "name": "Якуб ибн Нугман",
+      "englishName": "Yakub Ibn Nugman",
+      "language": "tt",
+      "file": "quran-tr_tt.nugman.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_tt.nugman.json.gz",
+      "bytes": 499148,
+      "sha256": "485c88a3b3310c0aa1bdfa7948a4d2aac8c226927e4d7851fef22f3ef7cdf627"
+    },
+    {
+      "id": "ug.saleh",
+      "name": "محمد صالح",
+      "englishName": "Muhammad Saleh",
+      "language": "ug",
+      "file": "quran-tr_ug.saleh.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ug.saleh.json.gz",
+      "bytes": 433301,
+      "sha256": "13edf70ae0d8ee2db99c15f4ff3b0dfe1a9ec0da140c59300d3f2b0731c42c92"
+    },
+    {
+      "id": "ur.ahmedali",
+      "name": "احمد علی",
+      "englishName": "Ahmed Ali",
+      "language": "ur",
+      "file": "quran-tr_ur.ahmedali.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ur.ahmedali.json.gz",
+      "bytes": 304844,
+      "sha256": "4bdc9d569720f25fd199f9152b3e07c5cf2d9e900334878194e10722b97f9308"
+    },
+    {
+      "id": "ur.jalandhry",
+      "name": "جالندہری",
+      "englishName": "Fateh Muhammad Jalandhry",
+      "language": "ur",
+      "file": "quran-tr_ur.jalandhry.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ur.jalandhry.json.gz",
+      "bytes": 353061,
+      "sha256": "9a2e57e805d10ffa752c2886dd2d8a09b1acae2e0cde921f3e406c721fd09940"
+    },
+    {
+      "id": "ur.jawadi",
+      "name": "علامہ جوادی",
+      "englishName": "Syed Zeeshan Haider Jawadi",
+      "language": "ur",
+      "file": "quran-tr_ur.jawadi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ur.jawadi.json.gz",
+      "bytes": 338442,
+      "sha256": "4860791939da57b322db04fe3d9d132b99de338053e8611dd7b9986e7f8328cc"
+    },
+    {
+      "id": "ur.junagarhi",
+      "name": "محمد جوناگڑھی",
+      "englishName": "Muhammad Junagarhi",
+      "language": "ur",
+      "file": "quran-tr_ur.junagarhi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ur.junagarhi.json.gz",
+      "bytes": 357762,
+      "sha256": "2629491a2aa253969e03ae5ce715a68f82162221ffb36a81629e2d09f92f27d3"
+    },
+    {
+      "id": "ur.kanzuliman",
+      "name": "احمد رضا خان",
+      "englishName": "Ahmed Raza Khan",
+      "language": "ur",
+      "file": "quran-tr_ur.kanzuliman.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ur.kanzuliman.json.gz",
+      "bytes": 296537,
+      "sha256": "ddb50637ebac5f455b8c609d2394fe44d7eafeeb3c42daf60b874572c842cf94"
+    },
+    {
+      "id": "ur.maududi",
+      "name": "ابوالاعلی مودودی",
+      "englishName": "Abul A'ala Maududi",
+      "language": "ur",
+      "file": "quran-tr_ur.maududi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ur.maududi.json.gz",
+      "bytes": 387714,
+      "sha256": "c948f6b211271ca5729fe10c731c3e07bba45c40912309a00aff4d08f98c83c4"
+    },
+    {
+      "id": "ur.najafi",
+      "name": "محمد حسین نجفی",
+      "englishName": "Muhammad Hussain Najafi",
+      "language": "ur",
+      "file": "quran-tr_ur.najafi.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ur.najafi.json.gz",
+      "bytes": 393014,
+      "sha256": "90ab54bf142b12ba70c7ce39e1a907d36a9a4caab6dee4b40593df79faf192dc"
+    },
+    {
+      "id": "ur.qadri",
+      "name": "طاہر القادری",
+      "englishName": "Tahir ul Qadri",
+      "language": "ur",
+      "file": "quran-tr_ur.qadri.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_ur.qadri.json.gz",
+      "bytes": 455471,
+      "sha256": "a3dfe5c29825751327a818f3a50839f48fec35ddc055eb912c989d1f9f87e52b"
+    },
+    {
+      "id": "uz.sodik",
+      "name": "Мухаммад Содик",
+      "englishName": "Muhammad Sodik Muhammad Yusuf",
+      "language": "uz",
+      "file": "quran-tr_uz.sodik.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_uz.sodik.json.gz",
+      "bytes": 572781,
+      "sha256": "4bcfbc452957a091f9f7e2f3558474366203641711b210345283ea7f32bc7b7f"
+    },
+    {
+      "id": "zh.jian",
+      "name": "马坚",
+      "englishName": "Ma Jian",
+      "language": "zh",
+      "file": "quran-tr_zh.jian.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_zh.jian.json.gz",
+      "bytes": 271083,
+      "sha256": "96984d060d40dcbbb671800977d4018de002618a28c20f8c604aec0b045f0f64"
+    },
+    {
+      "id": "zh.majian",
+      "name": "Ma Jian (Traditional)",
+      "englishName": "Ma Jian",
+      "language": "zh",
+      "file": "quran-tr_zh.majian.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_zh.majian.json.gz",
+      "bytes": 273550,
+      "sha256": "17147e435b5475ce7703c9ae48f1ddecc526d16988210e0fdceee2cd54f84455"
+    },
+    {
+      "id": "zh.mazhonggang",
+      "name": "Ma Zhong Gang",
+      "englishName": "马仲刚",
+      "language": "zh",
+      "file": "quran-tr_zh.mazhonggang.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/quran-tr_zh.mazhonggang.json.gz",
+      "bytes": 303065,
+      "sha256": "3a1e0a268701dc369aad0005ecf72d4eb7e175ca876f6eed63c901c3d077ee33"
+    }
+  ]
+}

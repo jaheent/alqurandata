@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "editions": [
+    {
+      "id": "tam-bukhari",
+      "collection": "bukhari",
+      "language": "Tamil",
+      "languageCode": "tam",
+      "file": "hadith-tr_tam-bukhari.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_tam-bukhari.json.gz",
+      "bytes": 1975680,
+      "sha256": "e433bb838ef89999f7f7f2828d26e56248ac9a07de0cc23d1d357d75afef01c6"
+    },
+    {
+      "id": "tam-muslim",
+      "collection": "muslim",
+      "language": "Tamil",
+      "languageCode": "tam",
+      "file": "hadith-tr_tam-muslim.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_tam-muslim.json.gz",
+      "bytes": 716285,
+      "sha256": "43e5ab61e2224c0375e16c2438b5411a5a8a0d38119461d18f2e8e5295d0fa04"
+    },
+    {
+      "id": "ben-bukhari",
+      "collection": "bukhari",
+      "language": "Bengali",
+      "languageCode": "ben",
+      "file": "hadith-tr_ben-bukhari.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_ben-bukhari.json.gz",
+      "bytes": 2158759,
+      "sha256": "8ae6fe3b9334d12238fb894ef71ddafdeb829e5607635f0af1b6c7f0474a4797"
+    },
+    {
+      "id": "ben-muslim",
+      "collection": "muslim",
+      "language": "Bengali",
+      "languageCode": "ben",
+      "file": "hadith-tr_ben-muslim.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_ben-muslim.json.gz",
+      "bytes": 1297347,
+      "sha256": "77475b40a70dc8acf1b3f672435cc1bbff8ea34dc08fc516f489f7636e1f1c36"
+    },
+    {
+      "id": "fra-bukhari",
+      "collection": "bukhari",
+      "language": "French",
+      "languageCode": "fra",
+      "file": "hadith-tr_fra-bukhari.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_fra-bukhari.json.gz",
+      "bytes": 1208912,
+      "sha256": "712d3cbad1a1418a6d7b74a143ef02253371f7c05517f512529fc0bca1b4b9b7"
+    },
+    {
+      "id": "fra-muslim",
+      "collection": "muslim",
+      "language": "French",
+      "languageCode": "fra",
+      "file": "hadith-tr_fra-muslim.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_fra-muslim.json.gz",
+      "bytes": 811835,
+      "sha256": "4e24f08070b4b030553d54e6619cd03a1b41add44386680eb5420189a9c9014a"
+    },
+    {
+      "id": "ind-bukhari",
+      "collection": "bukhari",
+      "language": "Indonesian",
+      "languageCode": "ind",
+      "file": "hadith-tr_ind-bukhari.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_ind-bukhari.json.gz",
+      "bytes": 1320887,
+      "sha256": "0642fb14986c74b764be9880da14d1414be4ca8e7a4cb21b6f152a25691e24ea"
+    },
+    {
+      "id": "ind-muslim",
+      "collection": "muslim",
+      "language": "Indonesian",
+      "languageCode": "ind",
+      "file": "hadith-tr_ind-muslim.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_ind-muslim.json.gz",
+      "bytes": 1030994,
+      "sha256": "c7a1022620298e3ebef8d399f856be4b40f9b67a0483270970bbf0c16897f7ff"
+    },
+    {
+      "id": "rus-bukhari",
+      "collection": "bukhari",
+      "language": "Russian",
+      "languageCode": "rus",
+      "file": "hadith-tr_rus-bukhari.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_rus-bukhari.json.gz",
+      "bytes": 1503161,
+      "sha256": "d139a1a9cbaf6931bb706f92c8911c9a1d492f17a024c7f8021e82dd2617eef8"
+    },
+    {
+      "id": "rus-muslim",
+      "collection": "muslim",
+      "language": "Russian",
+      "languageCode": "rus",
+      "file": "hadith-tr_rus-muslim.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_rus-muslim.json.gz",
+      "bytes": 411510,
+      "sha256": "4349bbd203ec5e8034c75d5e80068681b667f593115e47c8769745fd547d5a6b"
+    },
+    {
+      "id": "tur-bukhari",
+      "collection": "bukhari",
+      "language": "Turkish",
+      "languageCode": "tur",
+      "file": "hadith-tr_tur-bukhari.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_tur-bukhari.json.gz",
+      "bytes": 2802439,
+      "sha256": "881f670f6e1e1b34c794718fe69fcc2b57300af5f732e43aa5142f12b42c373d"
+    },
+    {
+      "id": "tur-muslim",
+      "collection": "muslim",
+      "language": "Turkish",
+      "languageCode": "tur",
+      "file": "hadith-tr_tur-muslim.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_tur-muslim.json.gz",
+      "bytes": 1639088,
+      "sha256": "b3fc2b19a3163fbc2730b23891e39af77b1fa89af6f15aa39ee69b889ff151b2"
+    },
+    {
+      "id": "urd-bukhari",
+      "collection": "bukhari",
+      "language": "Urdu",
+      "languageCode": "urd",
+      "file": "hadith-tr_urd-bukhari.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_urd-bukhari.json.gz",
+      "bytes": 1671934,
+      "sha256": "9695adebe7bcacf870fa125e39af5d4ea08c431bc9251a80a6019df32cf5af5d"
+    },
+    {
+      "id": "urd-muslim",
+      "collection": "muslim",
+      "language": "Urdu",
+      "languageCode": "urd",
+      "file": "hadith-tr_urd-muslim.json.gz",
+      "url": "https://github.com/jaheent/alqurandata/releases/download/data-v1/hadith-tr_urd-muslim.json.gz",
+      "bytes": 1213774,
+      "sha256": "3a00e91bae40974a17e8be35e8e1ca944fd67786226e78f5e877c289795693f3"
+    }
+  ]
+}
