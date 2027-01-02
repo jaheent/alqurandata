@@ -463,6 +463,158 @@
       }
     },
     {
+      "id": "al-kawthar",
+      "topic": "",
+      "date": "2027-01-02",
+      "ref": "108:1–3",
+      "title": "Surah Al-Kawthar — Ten Words That Answered Grief and Mockery",
+      "subtitle": "The shortest surah in the Quran: overflowing gift, grateful worship, and a lasting name",
+      "tags": [
+        "surah",
+        "gratitude",
+        "prayer",
+        "comfort",
+        "legacy",
+        "hapax"
+      ],
+      "ayahs": [],
+      "excerpts": [
+        {
+          "ref": "Al-Kawthar, 108:1",
+          "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+          "en": "Indeed, We have granted you, [O Muhammad], al-Kawthar."
+        },
+        {
+          "ref": "Al-Kawthar, 108:2",
+          "ar": "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ",
+          "en": "So pray to your Lord and sacrifice [to Him alone]."
+        },
+        {
+          "ref": "Al-Kawthar, 108:3",
+          "ar": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ",
+          "en": "Indeed, your enemy is the one cut off."
+        }
+      ],
+      "strip_bismillah_first": false,
+      "visual": "",
+      "sections": [
+        {
+          "label": "Three Beats in Ten Words",
+          "body": "",
+          "table": {
+            "headers": [
+              "Verse",
+              "Key Word",
+              "Root Note",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "108:1",
+                "ٱلْكَوْثَرَ",
+                "كثر (intensified form)",
+                "Overflowing gift & river in Paradise"
+              ],
+              [
+                "108:2",
+                "فَصَلِّ · وَٱنْحَرْ",
+                "نحر (only 1× in Quran)",
+                "Grateful prayer & sacrifice to Allah alone"
+              ],
+              [
+                "108:3",
+                "شَانِئَكَ · ٱلْأَبْتَرُ",
+                "بتر (only 1× in Quran)",
+                "The mockers themselves are cut off"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "Reflection",
+          "body": "Surah Al-Kawthar is the shortest surah in the entire Quran — only three ayahs and ten words, shorter than Al-Asr (14 words), Al-Ikhlas (15), and An-Nasr (19) [1]. Yet within those ten words, Allah answered one of the deepest griefs of the Prophet's ﷺ life.\n\nWhen the Prophet ﷺ lost his young son, enemies in Makkah mocked him behind his back, calling him al-abtar — \"cut off,\" a man with no son left to carry his name [2]. Allah did not respond with a long defense. He opened directly with إِنَّآ (Indeed, We!) — using the majestic \"We\" to announce a gift so vast that it swallows every insult [3]. That gift is ٱلْكَوْثَرَ, an intensified Arabic form of \"abundance\" (كثر) [3]. Sahih Muslim records that when this surah came down, the Prophet ﷺ lifted his head smiling and told his Companions that al-Kawthar is a river his Lord promised him in Paradise [4]. Sahih al-Bukhari adds Ibn Abbas's explanation that it means abundant good — with the river in Paradise being one great part of that vast goodness [5].\n\nThen notice what Allah commanded next: فَصَلِّ لِرَبِّكَ وَٱنْحَرْ — So pray to your Lord and sacrifice. Allah did not tell him to spend his energy arguing with the mockers. Instead, He turned his grief straight toward رَبِّكَ (your Lord): thank Him in prayer, giving Him your heart and body, and in sacrifice (وَٱنْحَرْ, appearing only once in the Quran), giving up what human hearts naturally cling to [1][6].\n\nOnly at the very end does the surah answer the insult. They threw the word ٱلْأَبْتَرُ (cut off) at him — so Allah uses it just once in the entire Quran, placing the emphatic word هُوَ (\"he alone\") right before it: it is the one who hates you who is truly cut off from lasting good and remembrance [1][6].\n\nHistory has already spoken the last word. Nobody remembers those mockers with love today, while the name of Prophet Muhammad ﷺ is sent peace upon every single day across the entire earth. When loss or criticism tries to shrink your heart, Allah's answer stays the same: stay close to your Lord in worship and gratitude, and trust that what He gives is never cut off."
+        }
+      ],
+      "footnotes": [
+        "[1] Verified counts (Quranic Arabic Corpus): Surah Al-Kawthar (3 ayahs, 10 words, 7 unique roots — compare Al-Asr: 14, Al-Ikhlas: 15, An-Nasr: 19). Two roots appear only once in the entire Quran: نحر (وَٱنْحَرْ, 108:2) and بتر (ٱلْأَبْتَرُ, 108:3).",
+        "[2] Asbab al-Nuzul (Al-Wahidi) on 108:1–3, recording the mockery after the death of the Prophet's ﷺ son Abdullah.",
+        "[3] At-Tahrir wat-Tanwir (Ibn Ashur) on 108:1, noting the emphatic opening إِنَّآ and the intensified faw'al pattern of ٱلْكَوْثَرَ meaning overflowing good.",
+        "[4] Sahih Muslim #894 (Book of Prayers), narrated by Anas ibn Malik — the Prophet ﷺ waking up smiling upon receiving Surah Al-Kawthar and describing the river promised to him.",
+        "[5] Sahih al-Bukhari #6578 (Book of Ar-Riqaq), narrated by Ibn Abbas and Sa'id ibn Jubayr — ٱلْكَوْثَرَ means abundant good, including the river in Paradise.",
+        "[6] Tafsir as-Sa'di on 108:1–3, explaining why prayer and sacrifice embody gratitude, and why the enemy is cut off from all lasting good and remembrance."
+      ],
+      "translations": {
+        "ta": {
+          "label": "தமிழ்",
+          "title": "ஸூரத்துல் கவ்ஸர் — துயரத்திற்கும் ஏளனத்திற்கும் பதிலளித்த பத்து சொற்கள்",
+          "subtitle": "குர்ஆனின் மிகச் சிறிய அத்தியாயம்: அளவற்ற கொடை, நன்றியுள்ள வணக்கம், அழியாத பெயர்",
+          "excerpts": [
+            {
+              "ref": "அல்-கவ்ஸர், 108:1",
+              "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+              "en": "(நபியே!) நிச்சயமாக நாம் உமக்கு கவ்ஸர் (என்ற தடாகத்தை) கொடுத்திருக்கின்றோம்."
+            },
+            {
+              "ref": "அல்-கவ்ஸர், 108:2",
+              "ar": "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ",
+              "en": "எனவே, உம் இறைவனுக்கு நீர் தொழுது, குர்பானியும் கொடுப்பீராக."
+            },
+            {
+              "ref": "அல்-கவ்ஸர், 108:3",
+              "ar": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ",
+              "en": "நிச்சயமாக உம்முடைய பகைவன் (எவனோ) அவன்தான் சந்ததியற்றவன்."
+            }
+          ],
+          "sections": [
+            {
+              "label": "பத்து சொற்களில் மூன்று கட்டங்கள்",
+              "body": "",
+              "table": {
+                "headers": [
+                  "வசனம்",
+                  "முக்கியச் சொல்",
+                  "வேர்ச்சொல் குறிப்பு",
+                  "பொருள்"
+                ],
+                "rows": [
+                  [
+                    "108:1",
+                    "ٱلْكَوْثَرَ",
+                    "كثر (பெருக்க வடிவம்)",
+                    "அளவற்ற நன்மையும் சொர்க்கத்தின் நதியும்"
+                  ],
+                  [
+                    "108:2",
+                    "فَصَلِّ · وَٱنْحَرْ",
+                    "نحر (குர்ஆனில் 1× மட்டுமே)",
+                    "அல்லாஹ்வுக்கே தொழுகையும் குர்பானியும்"
+                  ],
+                  [
+                    "108:3",
+                    "شَانِئَكَ · ٱلْأَبْتَرُ",
+                    "بتر (குர்ஆனில் 1× மட்டுமே)",
+                    "பகைவனே துண்டிக்கப்பட்டவன்"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "சிந்தனை",
+              "body": "ஸூரத்துல் கவ்ஸர் முழு குர்ஆனிலும் மிகச் சிறிய அத்தியாயம் — வெறும் மூன்று ஆயத்துகள் மற்றும் பத்து சொற்கள்; அல்-அஸ்ர் (14), அல்-இக்லாஸ் (15), அந்-நஸ்ர் (19) ஆகியவற்றை விடவும் சிறியது [1]. ஆனால் இந்தப் பத்து சொற்களுக்குள் நபி ﷺ அவர்களின் வாழ்வின் மிக ஆழமான துயரங்களில் ஒன்றிற்கு அல்லாஹ் ஆறுதல் அளித்தான்.\n\nநபி ﷺ அவர்களின் மகன் இளம் வயதில் மரணமடைந்தபோது, மக்காவின் எதிரிகள் அவரை அல்-அப்தர் — பெயர் நிலைக்காமல் \"துண்டிக்கப்பட்டவர்\" என்று கேலி செய்தனர் [2]. அல்லாஹ் நீண்ட வாதமாகப் பதிலளிக்கவில்லை. மாறாக إِنَّآ (நிச்சயமாக நாம்!) என்ற கம்பீரத் தொடக்கத்துடன் எல்லா ஏளனத்தையும் விழுங்கிவிடும் மிகப்பெரிய கொடையை அறிவித்தான் [3]. அந்தக் கொடைதான் ٱلْكَوْثَرَ — \"மிகுதி\" (كثر) என்பதன் பெருக்க வடிவம் [3]. தமிழ் மொழிபெயர்ப்பு சொர்க்கத்தின் கவ்ஸர் தடாகத்தைக் குறிப்பிடுகிறது. ஸஹீஹ் முஸ்லிமில் இவ்வத்தியாயம் இறங்கியதும் நபி ﷺ புன்னகையோடு தலையை உயர்த்தி, தன் இறைவன் சொர்க்கத்தில் வாக்களித்த நதியைத் தான் குறிப்பதாகக் கூறினார்கள் [4]. அதே நேரத்தில் ஸஹீஹ் புகாரியில் இப்னு அப்பாஸ் (ரழி) அவர்கள், இது அல்லாஹ் வழங்கிய அளவற்ற நன்மைகள் அனைத்தையும் குறிக்கிறது என்றும் சொர்க்க நதியும் அதன் ஒரு பகுதியே என்றும் தெளிவுபடுத்துகிறார்கள் [5].\n\nஅடுத்து அல்லாஹ் என்ன கட்டளையிட்டான் என்பதைப் பாருங்கள்: فَصَلِّ لِرَبِّكَ وَٱنْحَرْ — எனவே உம் இறைவனுக்குத் தொழுது, குர்பானியும் கொடுப்பீராக. ஏளனம் செய்தவர்களோடு வாதிட்டு நேரத்தைச் செலவிட அல்லாஹ் சொல்லவில்லை. அதற்குப் பதிலாக அவருடைய மனதை رَبِّكَ (உம் இறைவன்) பக்கம் திருப்பினான்: இதயத்தையும் உடலையும் பணிவிக்கும் தொழுகை, மனித மனம் இயல்பாகப் பற்றிக் கொள்ளும் செல்வத்தைத் தியாகம் செய்யும் குர்பானி (وَٱنْحَرْ — குர்ஆனில் ஒரே ஒரு முறை வரும் சொல்) [1][6].\n\nஇறுதியாகத்தான் அந்த ஏளனத்திற்குப் பதில் வருகிறது. அவர்கள் அவர் மீது வீசிய ٱلْأَبْتَرُ (துண்டிக்கப்பட்டவன்) என்ற சொல்லை அல்லாஹ் முழு குர்ஆனிலும் ஒரே ஒரு முறை மட்டுமே பயன்படுத்தி, அதற்கு முன்பாக هُوَ (\"அவன்தான்!\") என்ற அழுத்தமான சொல்லை வைக்கிறான்: சந்ததியோடும் அல்லாமல், எல்லா நன்மைகளிலிருந்தும் நிலைத்த நினைவிலிருந்தும் துண்டிக்கப்பட்டவன் உன்னைப் பகைப்பவன்தான் [1][6].\n\nவரலாறே இறுதித் தீர்ப்பைச் சொல்லிவிட்டது. அந்த எதிரிகளின் பெயர்களை இன்று யாரும் அன்போடு நினைவு கூர்வதில்லை; ஆனால் நபி முஹம்மது ﷺ அவர்களின் பெயர் உலகம் முழுவதும் ஒவ்வொரு நாளும் ஸலவாத்தோடு ஒலிக்கிறது. இழப்போ ஏளனமோ இதயத்தைச் சுருக்கும்போது அல்லாஹ்வின் பதில் மாறுவதில்லை: வணக்கத்திலும் நன்றியிலும் இறைவனோடு நெருங்கியிருங்கள் — அவன் கொடுப்பது ஒருபோதும் துண்டிக்கப்படுவதில்லை."
+            }
+          ],
+          "footnotes": [
+            "[1] குர்ஆன் முழுவதிலுமான எண்ணிக்கை (Quranic Arabic Corpus): ஸூரத்துல் கவ்ஸர் (3 ஆயத்துகள், 10 சொற்கள், 7 வேர்கள்; ஒப்பீடு: அல்-அஸ்ர் 14, அல்-இக்லாஸ் 15, அந்-நஸ்ர் 19). نحر (108:2) மற்றும் بتر (108:3) இரண்டும் குர்ஆனில் தலா 1 முறை மட்டுமே வருகின்றன.",
+            "[2] அஸ்பாபுன் நுஸூல் (அல்-வாஹிதி, 108:1–3): நபி ﷺ அவர்களின் மகன் அப்துல்லாஹ் மரணமடைந்த பின் எதிரிகள் செய்த ஏளனம்.",
+            "[3] அத்-தஹ்ரீர் வத்-தன்வீர் (இப்னு ஆஷூர், 108:1): إِنَّآ என்ற கம்பீரத் தொடக்கமும், ٱلْكَوْثَرَ இன் பெருக்கப் பொருளும்.",
+            "[4] ஸஹீஹ் முஸ்லிம் #894 (தொழுகை நூல்): அனஸ் இப்னு மாலிக் (ரழி) அறிவிப்பு — நபி ﷺ புன்னகையுடன் இவ்வத்தியாயத்தை அறிவித்து சொர்க்கத்தின் நதியை விளக்கியது.",
+            "[5] ஸஹீஹ் அல்-புகாரி #6578 (அர்-ரிகாக் நூல்): இப்னு அப்பாஸ் (ரழி) — அளவற்ற நன்மைகள் (சொர்க்க நதியும் அதன் ஒரு பகுதி).",
+            "[6] தஃப்சீர் அஸ்-ஸஃதீ (108:1–3): தொழுகையும் குர்பானியும் நன்றியை வெளிப்படுத்தும் விதம், பகைவன் நிலைத்த நன்மைகளிலிருந்து துண்டிக்கப்படுவது."
+          ]
+        }
+      }
+    },
+    {
       "id": "al-ikhlas",
       "topic": "",
       "date": "2027-01-02",
