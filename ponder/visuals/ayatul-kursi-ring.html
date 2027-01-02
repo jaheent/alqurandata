@@ -279,6 +279,7 @@
           id: 'L1',
           tag: '1 ↔ 9',
           title: 'Divine Names',
+          titleTa: 'இறைவனின் திருநாமங்கள்',
           rare: false,
           lines: [1, 9],
           chips: [{ label: 'ٱلْقَيُّومُ · 3×', ar: true, rare: false }],
@@ -287,6 +288,7 @@
           id: 'L2',
           tag: '2 ↔ 8 · Unique',
           title: 'Zero Sleep, Zero Strain',
+          titleTa: 'கண்ணயர்ச்சியோ சிரமமோ இல்லை',
           rare: true,
           lines: [2, 8],
           chips: [
@@ -298,6 +300,7 @@
           id: 'L3',
           tag: '3 ↔ 7',
           title: 'Heavens, Earth & Kursi',
+          titleTa: 'வானங்கள், பூமியும் குர்ஸீயும்',
           rare: true,
           lines: [3, 7],
           chips: [
@@ -309,6 +312,7 @@
           id: 'L4',
           tag: '4 ↔ 6',
           title: 'By His Leave & Will',
+          titleTa: 'அவனது அனுமதியும் நாட்டமும்',
           rare: false,
           lines: [4, 6],
           chips: [
@@ -320,6 +324,7 @@
           id: 'L5',
           tag: '5 · Center',
           title: 'Complete Knowledge',
+          titleTa: 'முழுமையான ஞானம்',
           rare: false,
           lines: [5],
           chips: [
@@ -334,53 +339,68 @@
           layer: 'L1',
           rich: 'ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ <span class="kw">ٱلْحَىُّ ٱلْقَيُّومُ</span>',
           en: 'Allah — no deity except Him, the Ever-Living, the Sustainer of all existence.',
+          ta: 'அல்லாஹ் — அவனைத் தவிர வணக்கத்திற்குரியவன் வேறு யாரும் இல்லை; அவன் என்றும் உயிருள்ளவன், அனைத்தையும் நிலைநிறுத்துபவன்.',
         },
         2: {
           layer: 'L2',
           rich: 'لَا تَأْخُذُهُۥ <span class="kw-rare">سِنَةٌۭ</span> وَلَا نَوْمٌۭ',
           en: 'Neither drowsiness overtakes Him nor sleep.',
+          ta: 'சிறு கண்ணயர்ச்சியும் ஆழ்ந்த உறக்கமும் அவனைத் தீண்டுவதில்லை.',
         },
         3: {
           layer: 'L3',
           rich: 'لَّهُۥ مَا فِى <span class="kw">ٱلسَّمَٰوَٰتِ</span> وَمَا فِى <span class="kw">ٱلْأَرْضِ</span>',
           en: 'To Him belongs whatever is in the heavens and whatever is on the earth.',
+          ta: 'வானங்களிலும் பூமியிலும் உள்ள அனைத்தும் அவனுக்கே உரியவை.',
         },
         4: {
           layer: 'L4',
           rich: 'مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ <span class="kw">إِلَّا بِإِذْنِهِۦ</span>',
           en: 'Who is it that can intercede with Him except by His permission?',
+          ta: 'அவனது அனுமதியின்றி அவனிடம் பரிந்து பேசக்கூடியவன் யார்?',
         },
         5: {
           layer: 'L5',
           rich: '<span class="kw">يَعْلَمُ</span> مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ',
           en: 'He knows what is before them and what will be after them.',
+          ta: 'அவர்களுக்கு முன்னிருப்பதையும் பின்னிருப்பதையும் அவன் நன்கறிவான்.',
         },
         6: {
           layer: 'L4',
           rich: 'وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ <span class="kw">إِلَّا بِمَا شَآءَ</span>',
           en: 'And they encompass not a thing of His knowledge except for what He wills.',
+          ta: 'அவன் நாடியதைத் தவிர அவனது ஞானத்திலிருந்து எதையும் அவர்கள் சூழ்ந்தறிய முடியாது.',
         },
         7: {
           layer: 'L3',
           rich: 'وَسِعَ <span class="kw-rare">كُرْسِيُّهُ</span> <span class="kw">ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ</span>',
           en: 'His Kursi extends over the heavens and the earth,',
+          ta: 'அவனது குர்ஸீ வானங்களையும் பூமியையும் சூழ்ந்து விரிந்துள்ளது;',
         },
         8: {
           layer: 'L2',
           rich: 'وَلَا <span class="kw-rare">يَـُٔودُهُۥ</span> حِفْظُهُمَا',
           en: 'and their preservation tires Him not.',
+          ta: 'அவ்விரண்டையும் பாதுகாப்பது அவனுக்கு ஒருபோதும் சிரமமல்ல.',
         },
         9: {
           layer: 'L1',
           rich: 'وَهُوَ <span class="kw">ٱلْعَلِىُّ ٱلْعَظِيمُ</span>',
           en: 'And He is the Most High, the Most Great.',
+          ta: 'மேலும் அவன் மிக உயர்ந்தவன், மகத்துவமிக்கவன்.',
         },
       };
 
       const state = {
         idx: 0,
+        lang: window.__qsLang === 'ta' ? 'ta' : 'en',
         playing: !window.matchMedia('(prefers-reduced-motion: reduce)').matches,
         timer: null,
+      };
+
+      window.setQsLang = function (code) {
+        state.lang = code === 'ta' ? 'ta' : 'en';
+        render();
       };
 
       const mirrorView = document.getElementById('mirrorView');
@@ -434,7 +454,7 @@
 
       function render() {
         const cur = LAYERS[state.idx];
-        layerTitleEl.textContent = cur.title;
+        layerTitleEl.textContent = state.lang === 'ta' ? (cur.titleTa || cur.title) : cur.title;
         layerTagEl.textContent = cur.tag;
         layerTagEl.classList.toggle('rare', cur.rare);
 
@@ -452,7 +472,7 @@
               (n) => `
             <div class="d-line">
               <span class="d-num ${cur.rare ? 'rare' : ''}">${n}</span>
-              <div>${SEGMENTS[n].en}</div>
+              <div>${state.lang === 'ta' ? (SEGMENTS[n].ta || SEGMENTS[n].en) : SEGMENTS[n].en}</div>
             </div>
           `,
             )
