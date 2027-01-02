@@ -242,12 +242,18 @@
       .chips {
         display: flex;
         flex-wrap: wrap;
-        gap: 5px;
+        align-items: center;
+        gap: 6px;
       }
 
       .chip {
-        font-size: 10px;
-        padding: 1px 7px;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        min-height: 24px;
+        font-size: 10.5px;
+        line-height: 1.2;
+        padding: 2px 9px;
         border-radius: 999px;
         border: 1px solid var(--accent-border);
         background: var(--accent-soft);
@@ -262,7 +268,8 @@
 
       .chip .ar-chip {
         font-family: 'Scheherazade New', 'Amiri', serif;
-        font-size: 12.5px;
+        font-size: 13.5px;
+        line-height: 1.2;
         direction: rtl;
         unicode-bidi: isolate;
       }
@@ -306,7 +313,7 @@
           titleTa: 'இறைவனின் திருநாமங்கள்',
           rare: false,
           lines: [1, 9],
-          chips: [{ label: 'ٱلْقَيُّومُ · 3×', ar: true, rare: false }],
+          chips: [{ ar: 'ٱلْقَيُّومُ', label: '3×', rare: false }],
         },
         {
           id: 'L2',
@@ -316,8 +323,8 @@
           rare: true,
           lines: [2, 8],
           chips: [
-            { label: 'سِنَة (وسن) · 1×', ar: true, rare: true },
-            { label: 'يَـُٔودُهُۥ (أود) · 1×', ar: true, rare: true },
+            { ar: 'سِنَة', label: '(وسن) · 1×', rare: true },
+            { ar: 'يَـُٔودُهُۥ', label: '(أود) · 1×', rare: true },
           ],
         },
         {
@@ -328,8 +335,8 @@
           rare: true,
           lines: [3, 7],
           chips: [
-            { label: 'كُرْسِيّ (كرس) · 2×', ar: true, rare: true },
-            { label: 'vs 38:34', ar: false, rare: false },
+            { ar: 'كُرْسِيّ', label: '(كرس) · 2×', rare: true },
+            { label: 'vs 38:34', rare: false },
           ],
         },
         {
@@ -340,8 +347,8 @@
           rare: false,
           lines: [4, 6],
           chips: [
-            { label: 'إِلَّا', ar: true, rare: false },
-            { label: 'حوط · 28×', ar: true, rare: false },
+            { ar: 'إِلَّا', label: '', rare: false },
+            { ar: 'حوط', label: '28×', rare: false },
           ],
         },
         {
@@ -352,8 +359,8 @@
           rare: false,
           lines: [5],
           chips: [
-            { label: 'Muslim #1885', ar: false, rare: false },
-            { label: 'Bukhari #2311', ar: false, rare: false },
+            { label: 'Muslim #1885', rare: false },
+            { label: 'Bukhari #2311', rare: false },
           ],
         },
       ];
@@ -503,10 +510,11 @@
             .join('')}
           <div class="chips">
             ${cur.chips
-              .map(
-                (c) =>
-                  `<span class="chip ${c.rare ? 'rare' : ''}">${c.ar ? `<span class="ar-chip">${c.label}</span>` : c.label}</span>`,
-              )
+              .map((c) => {
+                const arPart = c.ar ? `<span class="ar-chip" dir="rtl" lang="ar">${c.ar}</span>` : '';
+                const lblPart = c.label ? `<span>${c.label}</span>` : '';
+                return `<span class="chip ${c.rare ? 'rare' : ''}">${arPart}${lblPart}</span>`;
+              })
               .join('')}
           </div>
         `;
